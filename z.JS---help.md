@@ -1,0 +1,1 @@
+Using `z.help()` will bring up the link to the documentation in the console. 
